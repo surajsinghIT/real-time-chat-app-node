@@ -1,0 +1,32 @@
+package installation
+=======================
+
+npm install express cors bcryptjs jsonwebtoken socket.io dotenv mongoose
+
+
+about jwt expiresIn 
+=======================
+you can give any time to expiresIn like:-
+"60"
+"120"
+"180"
+"200"
+"370000"
+
+"1m"
+"10m"
+"100m"
+"10000m"
+
+"1h"
+"10h"
+"100h"
+"300h"
+
+"1d"
+"10d"
+"100d"
+
+even years also but it is not suggested to gives years
+"1y"
+"100y"
